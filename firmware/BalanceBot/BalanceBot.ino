@@ -28,5 +28,20 @@ void setup()
 
 void loop()
 {
+    imu.update();
 
+    Serial.print("Angle: ");
+    Serial.print(imu.getAngle());
+
+    Serial.print(" | Accel Y: ");
+    Serial.print(imu.getAccelY());
+
+    Serial.print(" | Accel Z: ");
+    Serial.print(imu.getAccelZ());
+
+    Serial.print(" | Gyro X: ");
+    Serial.println(imu.getGyroX());
+
+
+    delay(100);
 }
